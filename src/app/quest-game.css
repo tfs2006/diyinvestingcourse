@@ -1,7 +1,7 @@
 .quest-section { padding: 64px max(30px, calc((100vw - 1140px) / 2)) 80px; background: var(--paper); }
 .quest-hero { display: grid; grid-template-columns: 1fr 300px; gap: 48px; align-items: end; margin-bottom: 34px; }
 .quest-hero h2 { margin: 14px 0 16px; color: var(--ink-deep); font-size: clamp(44px, 5.4vw, 72px); line-height: .98; font-weight: 740; letter-spacing: -.06em; }
-.quest-hero h1 em { color: #668d49; font-family: var(--serif); font-weight: 400; letter-spacing: -.05em; }
+.quest-hero h2 em { color: #668d49; font-family: var(--serif); font-weight: 400; letter-spacing: -.05em; }
 .quest-lead { max-width: 480px; margin: 0; color: #53665a; font-size: 17px; line-height: 1.7; }
 
 .quest-stats { display: grid; grid-template-columns: repeat(2, 1fr); gap: 10px; }
