@@ -1,4 +1,5 @@
 import CourseExperience from "./course-experience";
+import QuestGame from "./quest-game";
 import { courseModules, faqItems, totalLessons, totalMinutes } from "./course-data";
 
 const siteUrl = "https://diyinvestingcourse.com";
@@ -61,6 +62,7 @@ export default function HomePage() {
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(structuredData).replace(/</g, "\\u003c") }}
       />
+      <QuestGame />
       <CourseExperience />
     </>
   );
